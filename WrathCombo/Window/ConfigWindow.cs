@@ -151,6 +151,17 @@ internal class ConfigWindow : Dalamud.Interface.Windowing.Window
         {
             if (!table) return;
 
+            if (columns == 2)
+            {
+                var imageSize = new Vector2(125).Scale();
+                var leftColumnFlags = ImGuiTableColumnFlags.WidthFixed;
+                if (lastLeftColumnWidth < imageSize.X)
+                    leftColumnFlags |= ImGuiTableColumnFlags.NoResize;
+
+                ImGui.TableSetupColumn("##LeftColumn", leftColumnFlags, imageSize.X + 10f.Scale());
+            }
+            ImGui.TableSetupColumn("##RightColumn", ImGuiTableColumnFlags.WidthStretch);
+
             if (!Service.Configuration.UILeftColumnCollapsed)
                 DrawSidebar(topLeftSideHeight);
             else
@@ -182,11 +193,6 @@ internal class ConfigWindow : Dalamud.Interface.Windowing.Window
     private void DrawSidebar(float topLeftSideHeight)
     {
         var imageSize = new Vector2(125).Scale();
-        var leftColumnFlags = ImGuiTableColumnFlags.WidthFixed;
-        if (lastLeftColumnWidth < imageSize.X)
-            leftColumnFlags |= ImGuiTableColumnFlags.NoResize;
-
-        ImGui.TableSetupColumn("##LeftColumn", leftColumnFlags, imageSize.X + 10f.Scale());
         ImGui.TableNextColumn();
 
         var regionSize = ImGui.GetContentRegionAvail();
@@ -242,7 +248,7 @@ internal class ConfigWindow : Dalamud.Interface.Windowing.Window
             OpenWindow = OpenWindow.AutoRotation;
 
         ImGui.Spacing();
-        if (ImGui.Selectable("Custom Actions", OpenWindow == OpenWindow.CustomActions))
+        if (ImGui.Selectable(Text.MainWindowString("Button_CustomActions") + "###CustomActionsTab", OpenWindow == OpenWindow.CustomActions))
             OpenWindow = OpenWindow.CustomActions;
 
         ImGui.Spacing();
@@ -272,7 +278,6 @@ internal class ConfigWindow : Dalamud.Interface.Windowing.Window
 
     private void DrawBody()
     {
-        ImGui.TableSetupColumn("##RightColumn", ImGuiTableColumnFlags.WidthStretch);
         ImGui.TableNextColumn();
 
         using var rightChild = ImRaii.Child("###WrathRightSide", Vector2.Zero, false);

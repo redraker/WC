@@ -191,4 +191,70 @@
   <data name="Button_About" xml:space="preserve">
     <value>정보</value>
   </data>
+  <data name="Button_CustomActions" xml:space="preserve">
+    <value>사용자 지정 기술</value>
+  </data>
+  <data name="CustomActions_Intro" xml:space="preserve">
+    <value>이 탭에서 콤보 기술이나 매크로를 대신할 사용자 지정 기술을 단축바에 등록할 수 있습니다.</value>
+  </data>
+  <data name="CustomActions_Rotation" xml:space="preserve">
+    <value>콤보 버튼</value>
+  </data>
+  <data name="CustomActions_RotationHelp" xml:space="preserve">
+    <value>사용할 콤보 유형을 켜고 아이콘을 단축바로 끌어 놓으세요. 이 버튼으로 해당 유형의 간편 또는 고급 콤보를 실행하고, 기본 직업 기술은 필요할 때 직접 사용할 수 있습니다.</value>
+  </data>
+  <data name="CustomActions_KeepIcons" xml:space="preserve">
+    <value>사용자 지정 아이콘 유지 (적용하려면 기술을 단축바에 다시 등록)</value>
+  </data>
+  <data name="CustomActions_KeepIconsHelp" xml:space="preserve">
+    <value>사용자 지정 아이콘을 항상 표시합니다. 이 옵션을 끄면 콤보에서 다음에 사용할 기술의 아이콘이 표시됩니다.</value>
+  </data>
+  <data name="CustomActions_Utility" xml:space="preserve">
+    <value>플러그인 제어 버튼</value>
+  </data>
+  <data name="CustomActions_UtilityHelp" xml:space="preserve">
+    <value>아이콘을 단축바로 끌어 놓으면 단축바에서 플러그인을 제어할 수 있습니다.</value>
+  </data>
+  <data name="CustomActions_SingleTargetDPS" xml:space="preserve">
+    <value>단일 대상 공격</value>
+  </data>
+  <data name="CustomActions_SingleTargetDPSHelp" xml:space="preserve">
+    <value>단일 대상 공격 콤보를 사용합니다.</value>
+  </data>
+  <data name="CustomActions_AoEDPS" xml:space="preserve">
+    <value>광역 공격</value>
+  </data>
+  <data name="CustomActions_AoEDPSHelp" xml:space="preserve">
+    <value>광역 공격 콤보를 사용합니다.</value>
+  </data>
+  <data name="CustomActions_SingleTargetHeals" xml:space="preserve">
+    <value>단일 대상 회복</value>
+  </data>
+  <data name="CustomActions_SingleTargetHealsHelp" xml:space="preserve">
+    <value>단일 대상 회복 콤보를 사용합니다.</value>
+  </data>
+  <data name="CustomActions_AoEHeals" xml:space="preserve">
+    <value>광역 회복</value>
+  </data>
+  <data name="CustomActions_AoEHealsHelp" xml:space="preserve">
+    <value>광역 회복 콤보를 사용합니다.</value>
+  </data>
+  <data name="CustomActions_AutoOn" xml:space="preserve">
+    <value>자동 순환 켜기</value>
+  </data>
+  <data name="CustomActions_AutoOnHelp" xml:space="preserve">
+    <value>자동 순환을 켭니다.</value>
+  </data>
+  <data name="CustomActions_AutoOff" xml:space="preserve">
+    <value>자동 순환 끄기</value>
+  </data>
+  <data name="CustomActions_AutoOffHelp" xml:space="preserve">
+    <value>자동 순환을 끕니다.</value>
+  </data>
+  <data name="CustomActions_AutoToggle" xml:space="preserve">
+    <value>자동 순환 전환</value>
+  </data>
+  <data name="CustomActions_AutoToggleHelp" xml:space="preserve">
+    <value>자동 순환을 켜거나 끕니다.</value>
+  </data>
 </root>

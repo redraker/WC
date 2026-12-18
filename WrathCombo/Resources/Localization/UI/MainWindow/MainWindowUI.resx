@@ -200,4 +200,70 @@ to prevent unexpected behavior and bugs.</value>
   <data name="Button_About" xml:space="preserve">
     <value>About</value>
   </data>
+  <data name="Button_CustomActions" xml:space="preserve">
+    <value>Custom Actions</value>
+  </data>
+  <data name="CustomActions_Intro" xml:space="preserve">
+    <value>This tab contains custom actions that can stand in for combo buttons or macros.</value>
+  </data>
+  <data name="CustomActions_Rotation" xml:space="preserve">
+    <value>Rotation Buttons</value>
+  </data>
+  <data name="CustomActions_RotationHelp" xml:space="preserve">
+    <value>Enable the combo type you want and drag its icon to your hotbar. The button runs the selected Simple or Advanced combo and keeps your original job actions available for manual use.</value>
+  </data>
+  <data name="CustomActions_KeepIcons" xml:space="preserve">
+    <value>Keep custom icons (drag the action to the hotbar again to apply)</value>
+  </data>
+  <data name="CustomActions_KeepIconsHelp" xml:space="preserve">
+    <value>Always shows the custom icon. Turn this off to see the icon of the next action in the combo.</value>
+  </data>
+  <data name="CustomActions_Utility" xml:space="preserve">
+    <value>Utility Buttons</value>
+  </data>
+  <data name="CustomActions_UtilityHelp" xml:space="preserve">
+    <value>Drag these icons to your hotbar to control the plugin.</value>
+  </data>
+  <data name="CustomActions_SingleTargetDPS" xml:space="preserve">
+    <value>Single Target DPS</value>
+  </data>
+  <data name="CustomActions_SingleTargetDPSHelp" xml:space="preserve">
+    <value>Runs your single-target attack combo.</value>
+  </data>
+  <data name="CustomActions_AoEDPS" xml:space="preserve">
+    <value>AoE DPS</value>
+  </data>
+  <data name="CustomActions_AoEDPSHelp" xml:space="preserve">
+    <value>Runs your area attack combo.</value>
+  </data>
+  <data name="CustomActions_SingleTargetHeals" xml:space="preserve">
+    <value>Single Target Heals</value>
+  </data>
+  <data name="CustomActions_SingleTargetHealsHelp" xml:space="preserve">
+    <value>Runs your single-target healing combo.</value>
+  </data>
+  <data name="CustomActions_AoEHeals" xml:space="preserve">
+    <value>AoE Heals</value>
+  </data>
+  <data name="CustomActions_AoEHealsHelp" xml:space="preserve">
+    <value>Runs your area healing combo.</value>
+  </data>
+  <data name="CustomActions_AutoOn" xml:space="preserve">
+    <value>Auto-Rotation Enable</value>
+  </data>
+  <data name="CustomActions_AutoOnHelp" xml:space="preserve">
+    <value>Enables auto-rotation.</value>
+  </data>
+  <data name="CustomActions_AutoOff" xml:space="preserve">
+    <value>Auto-Rotation Disable</value>
+  </data>
+  <data name="CustomActions_AutoOffHelp" xml:space="preserve">
+    <value>Disables auto-rotation.</value>
+  </data>
+  <data name="CustomActions_AutoToggle" xml:space="preserve">
+    <value>Auto-Rotation Toggle</value>
+  </data>
+  <data name="CustomActions_AutoToggleHelp" xml:space="preserve">
+    <value>Toggles auto-rotation.</value>
+  </data>
 </root>

@@ -714,4 +714,68 @@
   <data name="AoEDamageTTS_defaultValue" xml:space="preserve">
     <value>끄기</value>
   </data>
+  <data name="TankbusterToast_Name" xml:space="preserve">
+    <value>방어 역할 대상 강공격 알림 표시</value>
+  </data>
+  <data name="TankbusterToast_helpMark" xml:space="preserve">
+    <value>방어 역할 대상 강공격을 감지하면 대상과 함께 화면에 알림을 표시합니다.</value>
+  </data>
+  <data name="TankbusterToast_recommendedValue" xml:space="preserve">
+    <value>사용자 선택</value>
+  </data>
+  <data name="TankbusterToast_defaultValue" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="AoEDamageToast_Name" xml:space="preserve">
+    <value>파티 피해 알림 표시</value>
+  </data>
+  <data name="AoEDamageToast_helpMark" xml:space="preserve">
+    <value>집합 또는 파티 전체 공격의 시전을 감지하면 화면에 알림을 표시합니다. 대상이 정해진 공격은 대상도 함께 표시합니다.</value>
+  </data>
+  <data name="AoEDamageToast_recommendedValue" xml:space="preserve">
+    <value>사용자 선택</value>
+  </data>
+  <data name="AoEDamageToast_defaultValue" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="UseExperimentalHP_Name" xml:space="preserve">
+    <value>실험적 HP 판정</value>
+  </data>
+  <data name="UseExperimentalHP_helpMark" xml:space="preserve">
+    <value>게임 화면에 반영되기 전에 얻은 피해와 회복 수치를 사용해 내부 HP를 먼저 갱신합니다.
+
+피해나 회복 수치가 표시되기 전에 동작할 수 있습니다. 예를 들어 이동으로 시전을 취소하지 않는 구간에 들어서면 마법의 수치가 이미 결정됩니다.
+
+자동 전투에서 회복 기술을 중복 사용하지 않도록 회복 역할에 특히 권장됩니다. 공격 역할은 적이 사망한 것으로 표시되기 전에 결정타가 나가는 시점에 대상을 바꿉니다.
+
+현재 기능과 자동 전투의 HP 비율 판정에 사용합니다.</value>
+  </data>
+  <data name="UseExperimentalHP_recommendedValue" xml:space="preserve">
+    <value>사용자 선택</value>
+  </data>
+  <data name="UseExperimentalHP_defaultValue" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="UseExperimentalHP_warningMark" xml:space="preserve">
+    <value>실험 기능으로 예상과 다르게 작동할 수 있습니다. 문제가 발생하면 알려 주세요.</value>
+  </data>
+  <data name="PenaltyPause_Name" xml:space="preserve">
+    <value>기믹 대응 기술 잠금 시간</value>
+  </data>
+  <data name="PenaltyPause_defaultValue" xml:space="preserve">
+    <value>1.5</value>
+  </data>
+  <data name="PenaltyPause_unitLabel" xml:space="preserve">
+    <value>초</value>
+  </data>
+  <data name="PenaltyPause_helpMark" xml:space="preserve">
+    <value>행동 시 불이익이 있는 기믹을 감지하면, 기믹이 처리되기까지 이 시간 이하가 남았을 때 단축바 콤보 기술을 잠급니다. 발화, 가속도 폭탄, 시선 등이 해당합니다.
+
+일부 기믹은 이 설정과 관계없이 별도의 시간을 사용합니다.
+
+0으로 설정하면 이 기능을 끕니다.</value>
+  </data>
+  <data name="PenaltyPause_recommendedValue" xml:space="preserve">
+    <value>서버 지연이 클수록 값을 늘리세요.</value>
+  </data>
 </root>

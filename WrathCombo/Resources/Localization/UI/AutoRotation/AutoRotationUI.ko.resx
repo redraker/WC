@@ -366,4 +366,34 @@
   <data name="HelpText_HandleTankbusters" xml:space="preserve">
     <value>감지된 탱커 버스터의 피해를 경감하기 위해 대상자에게 방어 기술을 사용합니다. (설정 {0}을(를) 제외하고 최대 1개의 기술만 사용)</value>
   </data>
+  <data name="Checkbox_TreasureHuntPriority" xml:space="preserve">
+    <value>보물고 처치 순서 우선</value>
+  </data>
+  <data name="HelpText_TreasureHuntPriority" xml:space="preserve">
+    <value>적 이름표에 숫자 징표(1~5)가 붙으면, 남은 징표 중 숫자가 가장 낮은 적이 쓰러질 때까지 그 적만 공격합니다. 보물고에 등장하는 마물과 같은 징표를 쓰는 다른 전투에 적용됩니다.</value>
+  </data>
+  <data name="Include_Shields" xml:space="preserve">
+    <value>보호막 포함</value>
+  </data>
+  <data name="Include_Shields_Helptext" xml:space="preserve">
+    <value>모든 HP 조건에 보호막 비율을 포함합니다.</value>
+  </data>
+  <data name="PauseNoTarget" xml:space="preserve">
+    <value>대상이 없으면 콤보 기술 일시 정지</value>
+  </data>
+  <data name="PauseNoTargetHelp" xml:space="preserve">
+    <value>선택한 대상 지정 방식에서 대상을 찾지 못하면 콤보 기술을 일시 정지합니다. 대상이 없을 때 자신에게 사용하는 기술도 막을 수 있습니다.</value>
+  </data>
+  <data name="AutomaticActivationHeader" xml:space="preserve">
+    <value>자동 활성화 설정</value>
+  </data>
+  <data name="CombatSettingHeader" xml:space="preserve">
+    <value>전투 설정</value>
+  </data>
+  <data name="OnlyAoEManualTargetSet" xml:space="preserve">
+    <value>직접 대상을 잡았을 때만 광역 공격</value>
+  </data>
+  <data name="OnlyAoEManualTargetSetHelp" xml:space="preserve">
+    <value>먼저 대상을 직접 지정해야 광역 공격을 시작합니다. 그 다음에는 광역 공격에 가장 적합한 대상으로 전환할 수 있습니다.</value>
+  </data>
 </root>

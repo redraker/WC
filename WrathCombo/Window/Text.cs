@@ -55,6 +55,8 @@ namespace WrathCombo.Window
         // Expose TextInfo for formatting purposes (Job Names)
         public static TextInfo TextFormatting => _gameCulture.TextInfo;
 
+        internal static string MainWindowString(string key) => MainWindowUI.ResourceManager.GetString(key, _gameCulture) ?? key;
+
         internal static void OnLanguageChanged(string newLang)
         {
             // Update the global culture

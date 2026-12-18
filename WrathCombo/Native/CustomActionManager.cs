@@ -1,4 +1,4 @@
-﻿using Dalamud.Hooking;
+using Dalamud.Hooking;
 using Dalamud.Interface.Textures;
 using Dalamud.Interface.Textures.TextureWraps;
 using Dalamud.Plugin.Services;
@@ -22,6 +22,7 @@ using WrathCombo.AutoRotation;
 using WrathCombo.Combos.PvE;
 using WrathCombo.Extensions;
 using WrathCombo.Services;
+using WrathCombo.Window;
 
 namespace WrathCombo.Native;
 
@@ -145,7 +146,7 @@ public sealed unsafe class CustomActionManager : IDisposable
 
     private byte* FormatNameDetour(int nameType, uint rowId, uint detailType, uint parameter)
     {
-        if (P.CustomActions.Manager.Actions.TryGetFirst(x => x.Id == rowId, out var act))
+        if (_actions.TryGetValue(rowId, out var act))
         {
             return (byte*)act.NamePtr;
         }
@@ -154,7 +155,7 @@ public sealed unsafe class CustomActionManager : IDisposable
 
     private void* UpdateTooltipDetour(uint rowId)
     {
-        if (P.CustomActions.Manager.Actions.TryGetFirst(x => x.Id == rowId, out var act))
+        if (_actions.TryGetValue(rowId, out var act))
         {
             return (void*)act.TransientRowPtr;
         }
@@ -418,15 +419,15 @@ public sealed unsafe class CustomActionSetup : IDisposable
         EzSignatureHelper.Initialize(this);
         AddonActionBarBase_ReceiveEventHook?.Enable();
         Manager = new(Svc.SigScanner, Svc.Hook, Svc.Texture, Svc.Framework);
-        _singleTargetDPS = new(All.SingleTargetDPS, "Single Target DPS", "This is for the Single Target DPS combos.", 1504, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/SingleTargetDPS.png"));
-        _aoeDPS = new(All.AoEDPS, "AoE DPS", "This is for the AoE DPS combos.", 1505, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/AoEDPS.png"));
-        _singleTargeHeals = new(All.SingleTargetHeals, "Single Target Heals", "This is for the Single Target Heal combos.", 1508, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/SingleTargetHeals.png"));
-        _aoeHeals = new(All.AoeHeals, "AoE Heals", "This is for the AoE Heal combos.", 1510, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/AoEHeals.png"));
+        _singleTargetDPS = new(All.SingleTargetDPS, Text.MainWindowString("CustomActions_SingleTargetDPS"), Text.MainWindowString("CustomActions_SingleTargetDPSHelp"), 1504, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/SingleTargetDPS.png"));
+        _aoeDPS = new(All.AoEDPS, Text.MainWindowString("CustomActions_AoEDPS"), Text.MainWindowString("CustomActions_AoEDPSHelp"), 1505, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/AoEDPS.png"));
+        _singleTargeHeals = new(All.SingleTargetHeals, Text.MainWindowString("CustomActions_SingleTargetHeals"), Text.MainWindowString("CustomActions_SingleTargetHealsHelp"), 1508, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/SingleTargetHeals.png"));
+        _aoeHeals = new(All.AoeHeals, Text.MainWindowString("CustomActions_AoEHeals"), Text.MainWindowString("CustomActions_AoEHealsHelp"), 1510, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/AoEHeals.png"));
         _items = new(All.Items, "Item Not Found", "Users shouldn't see this", 1511);
         _newSavageBlade = new(All.Cease, "Cease!", "God says no! We don't want you to use actions currently.", 1512, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/NewSavageBlade.png"));
-        _autoOn = new(All.AutoOn, "Auto-Rotation Enable", "Enables auto-rotation.", 1523, onClick: () => AutoRotationController.ToggleAutoRotation(true), customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/WrathAutoOn.png"));
-        _autoOff = new(All.AutoOff, "Auto-Rotation Disable", "Disables auto-rotation.", 1526, onClick: () => AutoRotationController.ToggleAutoRotation(false), customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/WrathAutoOff.png"));
-        _autoToggle = new(All.AutoToggle, "Auto-Rotation Toggle", "Switches between enabled and disabled for auto-rotation", 1527, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/WrathAutoToggle.png"));
+        _autoOn = new(All.AutoOn, Text.MainWindowString("CustomActions_AutoOn"), Text.MainWindowString("CustomActions_AutoOnHelp"), 1523, onClick: () => AutoRotationController.ToggleAutoRotation(true), customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/WrathAutoOn.png"));
+        _autoOff = new(All.AutoOff, Text.MainWindowString("CustomActions_AutoOff"), Text.MainWindowString("CustomActions_AutoOffHelp"), 1526, onClick: () => AutoRotationController.ToggleAutoRotation(false), customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/WrathAutoOff.png"));
+        _autoToggle = new(All.AutoToggle, Text.MainWindowString("CustomActions_AutoToggle"), Text.MainWindowString("CustomActions_AutoToggleHelp"), 1527, customIconPath: Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName!, "Resources/WrathAutoToggle.png"));
 
         Manager.Register(_singleTargetDPS, _aoeDPS, _singleTargeHeals, _aoeHeals, _items, _newSavageBlade, _autoOn, _autoOff, _autoToggle);
     }

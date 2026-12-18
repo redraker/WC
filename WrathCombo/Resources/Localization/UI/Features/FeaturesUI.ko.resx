@@ -185,4 +185,13 @@
   <data name="Label_searchLabelText" xml:space="preserve">
     <value>검색:</value>
   </data>
+  <data name="Hover_BurstToggle" xml:space="preserve">
+    <value>/wrath burst custom 명령으로 전환하는 목록에 이 옵션을 추가하거나 목록에서 제거합니다.</value>
+  </data>
+  <data name="IncludedBurst" xml:space="preserve">
+    <value>이 옵션은 집중 공격 전환에 포함됩니다.</value>
+  </data>
+  <data name="ExcludedBurst" xml:space="preserve">
+    <value>이 옵션은 집중 공격 전환에서 제외됩니다.</value>
+  </data>
 </root>
