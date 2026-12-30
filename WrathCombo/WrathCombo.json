@@ -1,13 +1,13 @@
 {
   "Author": "Team Wrath",
-  "Name": "Wrath Combo",
+  "Name": "Wrath Combo (KR)",
   "InternalName": "WrathCombo",
   "DalamudApiLevel": 15,
-  "Punchline": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
-  "Description": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
-  "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
+  "Punchline": "직업별 기술 콤보를 버튼 하나로 사용하세요.",
+  "Description": "직업별로 PvE와 PvP에서 사용할 기술 콤보와 자동 순환을 설정할 수 있습니다.",
+  "RepoUrl": "https://github.com/redraker/WC",
   "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
-  "Changelog": "Please check the project's GitHub or Discord for a full changelog.",
+  "Changelog": "직업별 설정과 사용자 인터페이스에 한국어 번역을 적용했습니다.",
   "Tags": [
     "combo",
     "wrath",
@@ -17,5 +17,6 @@
     "rotation",
     "pve",
     "pvp"
-  ]
+  ],
+  "AcceptsFeedback": false
 }
